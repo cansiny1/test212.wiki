@@ -20,3 +20,4 @@ window.open('Calculator:///');
 <script>self.close();</script>
 </body>
 </html>
+<a href="https://gist.github.com/Arno0x/91388c94313b70a9819088ddf760683f"></a>
