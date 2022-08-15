@@ -9,3 +9,5 @@ Welcome to the test212 wiki!
 
 
 <a href="https://cgi-lib.berkeley.edu/ex/fup.html">berkleyu</a>
+<a href="\\localhost">berkleyu</a>
+<a href="\\1.2.3.4">berkleyu</a>
