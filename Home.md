@@ -19,4 +19,4 @@ Welcome to the test212 wiki!
 
 
 
-<object data="C:\Users\cns\AppData\Local\Microsoft\Edge\User Data\Safe Browsing Cookies" type="text/html" width="100%" height="50">asd</object>
+<object data="C:\Users\cns\AppData\Local\Microsoft\Edge\User Data\persisted_first_party_sets.json" type="text/html" width="100%" height="50">asd</object>
