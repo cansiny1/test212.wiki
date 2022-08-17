@@ -12,4 +12,4 @@ Welcome to the test212 wiki!
 <a href="\\localhost">berkleyu</a>
 <a href="\\1.2.3.4">berkleyu</a>
 <a href="https://live.sysinternals.com/">berkleyu</a>
-<a href="http://127.0.0.1:9000/conntest">berkleyu</a>
+<a href="http://localhost:9000/conntest">berkleyu</a>
