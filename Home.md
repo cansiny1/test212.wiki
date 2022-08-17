@@ -1,5 +1,7 @@
 Welcome to the test212 wiki!
-<a href="mailto:someone@yoursite.com">Email Us</a>
+<a href="::1:9000/conntest">Email Us</a>
+<a href="http://localhost:9000/conntest">Email Us</a>
+<a href="http://127.0.0.1:9000/conntest">Email Us</a>
 <a href="mailto:someone@yoursite.com">Email Us</a>
 <a href="ftp://theftpserver.com/files/acounts.pdf">Download file</a>
 <a href="ftp://username:password@theftpserver.com/files/acounts.pdf">Download file</a>
