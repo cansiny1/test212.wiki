@@ -12,4 +12,4 @@ Welcome to the test212 wiki!
 <a href="\\localhost">berkleyu</a>
 <a href="\\1.2.3.4">berkleyu</a>
 <a href="https://live.sysinternals.com/">berkleyu</a>
-<a href="edge://favorites">berkleyu</a>
+<a href="ssh://favorites">berkleyu</a>
